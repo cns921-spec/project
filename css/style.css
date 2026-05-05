@@ -1,0 +1,156 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(135deg, #fff5fa, #ffe4f1, #fff9fc);
+  color: #3b2630;
+  font-family: "Georgia", serif;
+}
+
+body::before {
+  content: "♡ ✧ ✿ ♡ ✧ ✿ ♡";
+  position: fixed;
+  top: 20px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 26px;
+  letter-spacing: 28px;
+  color: rgba(255, 105, 180, 0.25);
+  z-index: -1;
+}
+
+
+
+header {
+  background: linear-gradient(135deg, #ffc8dd, #ffafcc, #ffe5ec);
+  border-bottom: 5px double #fac8df;
+  position: relative;
+}
+
+header h1 {
+  color: #9d174d;
+  font-weight: bold;
+  letter-spacing: 4px;
+  text-shadow: 3px 3px 0 #ffd6e8;
+}
+
+header .fs-2 {
+  color: #b5176f;
+  font-style: italic;
+}
+
+header p.w-75 {
+  background: rgba(255, 255, 255, 0.65);
+  padding: 14px 24px;
+  border-radius: 999px;
+  border: 2px solid #ff9acb;
+  color: #7a284d;
+}
+
+.decor {
+  color: #ff69b4;
+  font-size: 1.4rem;
+  letter-spacing: 12px;
+  margin-top: 10px;
+}
+
+
+
+main {
+  padding-top: 90px;
+  padding-bottom: 60px;
+}
+
+.section-title {
+  color: #b5176f;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 40px;
+}
+
+
+
+.card {
+  border: 3px solid #ffb3d9;
+  border-radius: 30px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 15px 35px rgba(255, 105, 180, 0.25);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 25px 45px rgba(255, 105, 180, 0.4);
+}
+
+.card-img-top {
+  height: 260px;
+  object-fit: cover;
+  border-bottom: 3px solid #ffc8dd;
+  transition: transform 0.4s ease;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.05);
+}
+
+.card-body {
+  padding: 26px;
+  background: linear-gradient(180deg, #ffffff, #fff0f7);
+}
+
+.project-label {
+  color: #d63384;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.card-title {
+  color: #b5176f;
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+.card-title::before {
+  content: "♡ ";
+}
+
+.card-title::after {
+  content: " ✧";
+}
+
+.card-text {
+  color: #d495b1;
+  line-height: 1.6;
+}
+
+
+
+.btn-outline-secondary {
+  border: 2px solid #ff69b4;
+  color: #f46eb8;
+  background: rgb(242, 205, 237);
+  border-radius: 999px;
+  padding: 9px 20px;
+  font-weight: bold;
+}
+
+.btn-outline-secondary:hover {
+  background: #f8acd2;
+  color: white;
+  border-color: #a38594;
+}
+
+
+
+footer {
+  color: #df96be;
+  font-weight: bold;
+}
